@@ -1,7 +1,7 @@
 name: Update bias dashboard
 
 on:
- push:
+  push:
     branches: [main, master]
   schedule:
     - cron: "45 10 * * 1-5"
@@ -28,7 +28,6 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-        
 
       - name: Install dependencies
         run: pip install pandas numpy matplotlib
