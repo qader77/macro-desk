@@ -1,0 +1,326 @@
+{
+  "as_of": "2026-12-07",
+  "generated": "2026-12-07 19:14",
+  "regime": "stagflation",
+  "regime_label": "Stagflation (growth down, inflation up)",
+  "growth": -0.4,
+  "infl": 1.45,
+  "days": 68,
+  "last_month": "October 2026",
+  "tilt": {
+    "NQ": "\u2212\u2212",
+    "YM": "\u2212\u2212",
+    "DXY": "+",
+    "GOLD": "++"
+  },
+  "drives": [
+    {
+      "name": "10y real yield",
+      "unit": "%",
+      "last": 2.95,
+      "d1": 0.35,
+      "d3": 0.52,
+      "asof": "2026-12-07"
+    },
+    {
+      "name": "2y nominal",
+      "unit": "%",
+      "last": 4.86,
+      "d1": 0.4,
+      "d3": 0.47,
+      "asof": "2026-12-07"
+    },
+    {
+      "name": "10y nominal",
+      "unit": "%",
+      "last": 5.08,
+      "d1": 0.24,
+      "d3": 0.28,
+      "asof": "2026-12-07"
+    },
+    {
+      "name": "2s10s",
+      "unit": "pp",
+      "last": 0.22,
+      "d1": -0.16,
+      "d3": -0.19,
+      "asof": "2026-12-07"
+    },
+    {
+      "name": "10y breakeven",
+      "unit": "%",
+      "last": 2.11,
+      "d1": -0.13,
+      "d3": -0.26,
+      "asof": "2026-12-07"
+    },
+    {
+      "name": "VIX",
+      "unit": "",
+      "last": 21.7,
+      "d1": -6.5,
+      "d3": 6.0,
+      "asof": "2026-12-07"
+    },
+    {
+      "name": "Dollar index",
+      "unit": "",
+      "last": 104.6,
+      "d1": 3.05,
+      "d3": 5.76,
+      "asof": "2026-12-07"
+    },
+    {
+      "name": "Gold",
+      "unit": "$",
+      "last": 3788.0,
+      "d1": -325.0,
+      "d3": -651.0,
+      "asof": "2026-12-07"
+    },
+    {
+      "name": "Nasdaq-100",
+      "unit": "$",
+      "last": 26495.0,
+      "d1": -257.0,
+      "d3": -3044.0,
+      "asof": "2026-12-07"
+    }
+  ],
+  "corr60": {
+    "NQ-GOLD": 0.46,
+    "NQ-DXY": 0.24,
+    "GOLD-DXY": -0.08,
+    "NQ-YM": 0.71
+  },
+  "corr250": {
+    "NQ-GOLD": 0.33,
+    "NQ-DXY": -0.15,
+    "GOLD-DXY": -0.35,
+    "NQ-YM": 0.67
+  },
+  "fwd": [
+    {
+      "regime": "reflation",
+      "n": 32,
+      "NQ": 1.44,
+      "YM": 0.6,
+      "GOLD": 1.66,
+      "DXY": -0.02
+    },
+    {
+      "regime": "stagflation",
+      "n": 29,
+      "NQ": 0.66,
+      "YM": 0.76,
+      "GOLD": 1.29,
+      "DXY": 0.35
+    },
+    {
+      "regime": "goldilocks",
+      "n": 4,
+      "NQ": 0.46,
+      "YM": 0.75,
+      "GOLD": -4.89,
+      "DXY": 0.93
+    },
+    {
+      "regime": "deflation",
+      "n": 6,
+      "NQ": 2.78,
+      "YM": 2.39,
+      "GOLD": 1.59,
+      "DXY": 0.41
+    }
+  ],
+  "fwd_all": {
+    "NQ": 1.18,
+    "YM": 0.82,
+    "GOLD": 1.14,
+    "DXY": 0.22
+  },
+  "fwd_n": 71,
+  "betas": {
+    "window": 250,
+    "emp": {
+      "NQ": -0.02,
+      "YM": -0.23,
+      "GOLD": -0.63,
+      "DXY": 0.28
+    },
+    "corr": {
+      "NQ": -0.01,
+      "YM": -0.13,
+      "GOLD": -0.17,
+      "DXY": 0.43
+    },
+    "theory": {
+      "NQ": -1.0,
+      "YM": -0.6,
+      "GOLD": -0.8,
+      "DXY": 0.6
+    }
+  },
+  "events": [
+    {
+      "name": "CPI",
+      "key": "CPI",
+      "date": "2026-12-08",
+      "weekday": "Tue",
+      "time": "08:30",
+      "impact": 3,
+      "why": "second Tuesday",
+      "unit": "%",
+      "scale": 0.2,
+      "bp_per_sigma": 7,
+      "prior": 0.35
+    },
+    {
+      "name": "Core CPI",
+      "key": "Core CPI",
+      "date": "2026-12-08",
+      "weekday": "Tue",
+      "time": "08:30",
+      "impact": 3,
+      "why": "second Tuesday",
+      "unit": "%",
+      "scale": 0.13,
+      "bp_per_sigma": 8,
+      "prior": 0.3
+    },
+    {
+      "name": "PPI",
+      "key": "PPI",
+      "date": "2026-12-10",
+      "weekday": "Thu",
+      "time": "08:30",
+      "impact": 1,
+      "why": "second Thursday",
+      "unit": "%",
+      "scale": 0.36,
+      "bp_per_sigma": 2,
+      "prior": 0.35
+    },
+    {
+      "name": "Initial claims",
+      "key": "Jobless claims",
+      "date": "2026-12-10",
+      "weekday": "Thu",
+      "time": "08:30",
+      "impact": 1,
+      "why": "weekly Thursday",
+      "unit": "k",
+      "scale": 11,
+      "bp_per_sigma": 2,
+      "prior": 181.0
+    },
+    {
+      "name": "Retail sales",
+      "key": "Retail sales",
+      "date": "2026-12-15",
+      "weekday": "Tue",
+      "time": "08:30",
+      "impact": 2,
+      "why": "third Tuesday",
+      "unit": "%",
+      "scale": 0.85,
+      "bp_per_sigma": 4,
+      "prior": 0.21
+    },
+    {
+      "name": "Initial claims",
+      "key": "Jobless claims",
+      "date": "2026-12-17",
+      "weekday": "Thu",
+      "time": "08:30",
+      "impact": 1,
+      "why": "weekly Thursday",
+      "unit": "k",
+      "scale": 11,
+      "bp_per_sigma": 2,
+      "prior": 181.0
+    },
+    {
+      "name": "Core PCE",
+      "key": "Core PCE",
+      "date": "2026-12-24",
+      "weekday": "Thu",
+      "time": "08:30",
+      "impact": 2,
+      "why": "last Friday",
+      "unit": "%",
+      "scale": 0.14,
+      "bp_per_sigma": 6,
+      "prior": 0.29
+    },
+    {
+      "name": "Initial claims",
+      "key": "Jobless claims",
+      "date": "2026-12-24",
+      "weekday": "Thu",
+      "time": "08:30",
+      "impact": 1,
+      "why": "weekly Thursday",
+      "unit": "k",
+      "scale": 11,
+      "bp_per_sigma": 2,
+      "prior": 181.0
+    }
+  ],
+  "releases": {
+    "CPI": {
+      "unit": "%",
+      "scale": 0.2,
+      "bp_per_sigma": 7
+    },
+    "Core CPI": {
+      "unit": "%",
+      "scale": 0.13,
+      "bp_per_sigma": 8
+    },
+    "NFP": {
+      "unit": "k",
+      "scale": 157,
+      "bp_per_sigma": 6
+    },
+    "Core PCE": {
+      "unit": "%",
+      "scale": 0.14,
+      "bp_per_sigma": 6
+    },
+    "Retail sales": {
+      "unit": "%",
+      "scale": 0.85,
+      "bp_per_sigma": 4
+    },
+    "PPI": {
+      "unit": "%",
+      "scale": 0.36,
+      "bp_per_sigma": 2
+    },
+    "Jobless claims": {
+      "unit": "k",
+      "scale": 11,
+      "bp_per_sigma": 2
+    },
+    "GDP": {
+      "unit": "%",
+      "scale": 1.1,
+      "bp_per_sigma": 4
+    }
+  },
+  "priced": {
+    "y2": 4.86,
+    "y2_1m": 0.4,
+    "y2_3m": 0.47,
+    "be5": 2.11,
+    "be5_3m": -0.26,
+    "vix": 21.7,
+    "real": 2.95,
+    "real_3m": 0.52
+  },
+  "flip": [
+    "Inflation signal back under zero: breakevens and core PCE falling together",
+    "Growth signal back above zero: unemployment stabilising, industrial output re-accelerating"
+  ]
+}
